@@ -1,0 +1,13 @@
+# Your own songs and settings never belong in the repository
+/library/
+/config.json
+/index.json
+/setlist.json
+*.tmp
+*.part
+*.zip
+
+# Builds
+/.build/
+*.exe
+__pycache__/
