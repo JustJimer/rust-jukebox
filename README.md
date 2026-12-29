@@ -23,13 +23,20 @@ the game's memory or press keys for you.
 
 ## Start
 
-You need Windows and [Python 3.9 or newer](https://www.python.org/downloads/). Nothing else has to be installed.
+**[Download Rust Jukebox for Windows](https://github.com/JustJimer/rust-jukebox/releases/latest/download/Rust.Jukebox.exe)**
+(10 MB, no Python needed)
 
-1. Download this repository and unpack it.
-2. Double-click `Rust Jukebox.pyw`.
+1. Put `Rust.Jukebox.exe` in its own folder. It keeps your songs and settings next to itself.
+2. Start it. Windows may warn about an unknown app, because it is not signed. To run it anyway, choose **More info**,
+   then **Run anyway**.
 
-To get a single `.exe` that works without Python, run `python tools/build_exe.py`. Windows may warn about it,
-because it is not signed.
+All versions are on the [releases page](https://github.com/JustJimer/rust-jukebox/releases).
+
+### Run from source
+
+With [Python 3.9 or newer](https://www.python.org/downloads/) you can use the code directly. Nothing else has to be
+installed. Download this repository, unpack it and double-click `Rust Jukebox.pyw`. To build the `.exe` yourself, run
+`python tools/build_exe.py`.
 
 ## Play
 
